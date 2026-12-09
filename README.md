@@ -8,7 +8,7 @@
 
 国内用户如果不方便自己处理支付，可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -76,7 +76,7 @@ Credits 属于额外使用额度，并不会把 Plus 自动变成 Pro，也不�
 
 入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ### 第一步：确认自己的 ChatGPT 账号
 
@@ -100,7 +100,7 @@ Codex 是否可以登录
 
 打开：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 查看当前 Codex Credits 相关套餐。
 
@@ -272,7 +272,7 @@ Plus + Credits
 
 当前 Plus / Pro / Codex 方案：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -388,7 +388,7 @@ Usage & Billing
 
 如果不确定，可以先查看当前套餐：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -409,6 +409,6 @@ Plus / Pro
 
 国内 ChatGPT Plus、Pro、Codex Credits 自助开通入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体 Credits 数量、套餐价格、支付方式、处理时间和售后规则，请以网站实时页面说明为准。
